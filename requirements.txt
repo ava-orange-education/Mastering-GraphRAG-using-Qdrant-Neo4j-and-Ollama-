@@ -1,0 +1,7 @@
+# Pinned to the versions installed and imported on 29 November 2026.
+# Chapter 1 needs only these. Later chapters add neo4j, fastapi, spacy and so on.
+qdrant-client==1.20.0
+sentence-transformers==6.3.0
+numpy==2.5.5
+ollama==0.6.3
+pytest==9.2.0
